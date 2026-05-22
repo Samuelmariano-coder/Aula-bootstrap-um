@@ -1,0 +1,15 @@
+.container-fluid{
+    height: 20vh;
+    background-color: aqua;
+}
+.cor-nav{
+    background-color: brown;
+}
+.navbar{
+    height: 20vh;
+}
+.nav-link, .navbar-brand{
+     font-family:fantasy ;
+     font-size: 1.5rem;
+     color: aqua;
+}
